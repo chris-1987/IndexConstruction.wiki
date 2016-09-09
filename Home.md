@@ -1,3 +1,2 @@
-IndexForBin: an implementation ofFM-index for raw data (binary file)
-
-IndexFor
+IndexForBin: FM-index for raw data.
+IndexForConstant: constant-size index construction.
